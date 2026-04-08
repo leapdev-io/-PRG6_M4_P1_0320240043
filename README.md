@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### Membuat File **LICENSE** untuk Lisensi MIT:
 
 Jika Anda memilih untuk menggunakan **Lisensi MIT**, Anda dapat menambahkan file **LICENSE** di root folder proyek Anda dengan isi berikut:
@@ -25,3 +26,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+=======
+# -PRG6_M4_P1_0320240043
+>>>>>>> b70789515cd22def1342dce2b660b964fa21593a
